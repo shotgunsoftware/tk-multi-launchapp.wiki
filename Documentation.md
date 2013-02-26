@@ -6,6 +6,8 @@ Depending on your configuration options a menu entry will appear in Shotgun when
 
 For example, this screenshot comes from a site who's configuration uses this app three times to implement menus for Maya, Nuke and Photoshop.
 
+<center>![Tank Actions Menu](images/tank_actions_menu.png)</center>
+
 Currently supported applications and tank engines are:
 
 * [3DSMax](https://tank.shotgunsoftware.com/entries/22957912-The-3dsmax-Engine)
@@ -29,6 +31,10 @@ When 3DSMax is booting, the following will happen:
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
 
+### Extra configs
+
+No extra configs are necessary for the 3DSMax engine
+
 ## Hiero
 
 ## Maya
@@ -43,6 +49,10 @@ When Maya is booting, the following will happen:
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
 
+### Extra configs
+
+No extra configs are necessary for the Maya engine
+
 ## MotionBuilder
 
 This app registers a `init_tank.py` auto start script with MotionBuilder which MotionBuilder will call as part of its boot process. 
@@ -53,6 +63,10 @@ When MotionBuilder is booting, the following will happen:
 1. Using the tank Context API, the entity id passed from Shotgun is converted into a Tank Context. 
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
+
+### Extra configs
+
+No extra configs are necessary for the MotionBuilder engine
 
 ## Nuke
 
@@ -65,6 +79,10 @@ When Nuke is booting, the following will happen:
 1. Using the tank Context API, the entity id passed from Shotgun is converted into a Tank Context. 
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
+
+### Extra configs
+
+No extra configs are necessary for the Nuke engine
 
 ## Photoshop
 
