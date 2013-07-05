@@ -27,7 +27,7 @@ When 3DSMax is booting, the following will happen:
 
 1. 3DSMax will run `init_tank.ms` upon starting
 1. `init_tank.ms` makes sure a Python interpreter is available and runs `tank_startup.py`
-1. Using the Sgtk Context API, the entity id passed from Shotgun is converted into a Sgtk Context. 
+1. Using the Shotgun Toolkit Context API, the entity id passed from Shotgun is converted into a Toolkit Context. 
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
 
@@ -45,7 +45,7 @@ boot process.
 When Maya is booting, the following will happen:
 
 1. Maya starts execution of the `userSetup.py` startup script
-1. Using the Sgtk Context API, the entity id passed from Shotgun is converted into a Sgtk Context. 
+1. Using the Shotgun Toolkit Context API, the entity id passed from Shotgun is converted into a Toolkit Context. 
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
 
@@ -60,7 +60,7 @@ This app registers a `init_tank.py` auto start script with MotionBuilder which M
 When MotionBuilder is booting, the following will happen:
 
 1. MotionBuilder starts execution of the `init_tank.py` startup script
-1. Using the Sgtk Context API, the entity id passed from Shotgun is converted into a Sgtk Context. 
+1. Using the Shotgun Toolkit Context API, the entity id passed from Shotgun is converted into a Toolkit Context. 
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
 
@@ -76,7 +76,7 @@ boot process.
 When Nuke is booting, the following will happen:
 
 1. Nuke starts execution of the `menu.py` startup script
-1. Using the Sgtk Context API, the entity id passed from Shotgun is converted into a Sgtk Context. 
+1. Using the Shotgun Toolkit Context API, the entity id passed from Shotgun is converted into a Toolkit Context. 
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
 
@@ -91,7 +91,7 @@ This app will use the Adobe Extension Manager to install or make sure the Tank p
 When Photoshop is booting, the following will happen:
 
 1. Photoshop will start the execution of the Tank Plugin
-1. Using the Sgtk Context API, the entity id passed from Shotgun is converted into a Sgtk Context. 
+1. Using the Shotgun Toolkit Context API, the entity id passed from Shotgun is converted into a Toolkit Context. 
 1. Start the appropriate Engine (via `tank.system.start_engine()`) and pass in the Context. 
    The engine will take care of the rest.
 
