@@ -17,6 +17,17 @@ Currently supported applications and engines are:
 * [Nuke](https://tank.shotgunsoftware.com/entries/22115451-The-Nuke-Engine)
 * Photoshop
 
+## Launching applications that do not have an engine yet
+
+You can also use the launch app to start up applications that do not have a toolkit engine yet.
+In this case, folders will be created on disk for the shot, task or asset you are launching from
+and the application will be launched, but no code will run after application startup and no 
+Shotgun menu will appear inside the application. This means that you can launch applications
+that are not yet supported by toolkit from within Shotgun. 
+
+In order to do this, configure the app with paths to the application you wish to launch, but leave
+the engine option as an empty string.
+
 # Technical Details
 
 ## 3DSMax
