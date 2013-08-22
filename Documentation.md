@@ -10,12 +10,14 @@ For example, this screenshot comes from a site who's configuration uses this app
 
 Currently supported applications and engines are:
 
-* [3DSMax](https://tank.shotgunsoftware.com/entries/22957912-The-3dsmax-Engine)
+* 3DSMax
 * Hiero
-* [Maya](https://tank.shotgunsoftware.com/entries/22135256-The-Maya-Engine)
-* [MotionBuilder](https://tank.shotgunsoftware.com/entries/22115461-The-Motionbuilder-Engine)
-* [Nuke](https://tank.shotgunsoftware.com/entries/22115451-The-Nuke-Engine)
+* Maya
+* MotionBuilder
+* Nuke
 * Photoshop
+* Houdini
+* Softimage
 
 ## Launching applications that do not have an engine yet
 
