@@ -19,7 +19,56 @@ Currently supported applications and engines are:
 * Houdini
 * Softimage
 
-## Launching applications that do not have an engine yet
+## Set Environment Variables and Automate Behavior at Launch
+
+Applications often require certain certain environment variables, plugin paths, etc. to be set in order to properly function in a studio pipeline. The launch app helps cover this case via the 'before_app_launch' hook, which allows you to define a snippet of code to run each time an application starts up. By default, the 'before_app_launch' hook is a simple pass-through that does nothing, but it can be overridden by following the instructions in <a href='https://toolkit.shotgunsoftware.com/entries/24024798#Using%20Hooks%20to%20customize%20App%20Behaviour'>this doc</a>.
+
+For example, if you use <a href='https://www.zyncrender.com/'>Zync Render</a>, the Zync Maya plugin directory needs to be part of both $PYTHONPATH and $XBMLANGPATH. To have the launch app set these environment variables, update the 'before_app_launch' hook with a few lines of code, as follows:
+
+---FOLD---
+Set Environment Variables Example
+
+```
+def execute(self, **kwargs):
+    """
+    The execute functon of the hook will be called to start the required application        
+    """
+
+    # Example to show how to set env vars on Maya launch
+
+    # Append the desired path to the existing $PYTHONPATH to ensure
+    # everything upstream still works
+    os.environ["PYTHONPATH"] = os.environ["PYTHONPATH"] + os.pathsep + "~/Library/zync/zync-maya"
+
+    # Set $XBMLANGPATH to the desired path, may need to append it as
+    # with $PYTHONPATH if already defined in your pipeline
+    os.environ["XBMLANGPATH"] = "~/Library/zync/zync-maya"
+```
+
+You can also use the 'before_app_launch' to automate other behavior, including Shotgun updates. For example, you can configure the launch app to update the Task status each time it's run (as long as the launch is from a Task), as follows:
+
+---FOLD---
+Automate Task Status Update Example
+
+```
+def execute(self, **kwargs):
+    """
+    The execute functon of the hook will be called to start the required application        
+    """
+
+    # If there is a Task in the context, set its status to 'ip'
+
+    if self.parent.context.task:
+        task_id = self.parent.context.task['id']
+        data = {
+            'sg_status_list':'ip'
+        }
+        self.parent.shotgun.update("Task", task_id, data)
+```
+
+As you can imagine, there are many possibilities here, and the launch app aims to provide the flexibility your pipeline needs.
+
+## Launching Applications that do not have an Engine Yet
 
 You can also use the launch app to start up applications that do not have a toolkit engine yet.
 In this case, folders will be created on disk for the shot, task or asset you are launching from
