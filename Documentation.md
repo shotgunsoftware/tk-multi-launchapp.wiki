@@ -45,7 +45,7 @@ def execute(self, **kwargs):
     os.environ["XBMLANGPATH"] = "~/Library/zync/zync-maya"
 ```
 
-You can also use the 'before_app_launch' to automate other behavior, including Shotgun updates. For example, you can configure the launch app to update the Task status (in this case, to "in progress") each time it's run (as long as the launch is from a Task), as follows:
+You can also use the 'before_app_launch' to automate other behavior, including Shotgun updates. For example, you can configure the launch app to update the Task status (in this case, to "in progress") each time it's run (as long as the launch is from a Task, of course), as follows:
 
 ---FOLD---
 Automate Task Status Update Example
