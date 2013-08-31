@@ -44,6 +44,7 @@ def execute(self, **kwargs):
     # with $PYTHONPATH if already defined in your pipeline
     os.environ["XBMLANGPATH"] = "~/Library/zync/zync-maya"
 ```
+---FOLD---
 
 You can also use the 'before_app_launch' to automate other behavior, including Shotgun updates. For example, you can configure the launch app to update the Task status (in this case, to "in progress") each time it's run (as long as the launch is from a Task, of course), as follows:
 
@@ -65,6 +66,7 @@ def execute(self, **kwargs):
         }
         self.parent.shotgun.update("Task", task_id, data)
 ```
+---FOLD---
 
 As you can imagine, there are many possibilities here, and the launch app aims to provide the flexibility your pipeline needs.
 
