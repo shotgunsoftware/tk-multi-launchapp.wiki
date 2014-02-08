@@ -1,5 +1,8 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.17
+Event log statistics now also tracks the core API version.
+
 # v0.2.16
 Support for renamed env vars for photoshop engine.
 
@@ -85,6 +88,8 @@ Fixed issues with launching 3dsmax, removed the platforms parameter from the con
 
 # v0.0.1
 Initial Release to the Tank Store.
+
+
 
 
 
