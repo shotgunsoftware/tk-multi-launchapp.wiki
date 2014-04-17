@@ -1,5 +1,12 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.19
+Relaxed the error catching for the icon setting.
+
+*Details:*
+Relaxed throwing an error if the icon is set to a '{target_engine}'
+replacement string even if the engine setting is empty.
+
 # v0.2.18
 Support for the icon and versions settings.
 
@@ -98,6 +105,8 @@ Fixed issues with launching 3dsmax, removed the platforms parameter from the con
 
 # v0.0.1
 Initial Release to the Tank Store.
+
+
 
 
 
