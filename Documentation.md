@@ -18,6 +18,7 @@ Currently supported applications and engines are:
 * Photoshop
 * Houdini
 * Softimage
+* Flame
 
 ## Use Command Line Arguments at Launch
 
