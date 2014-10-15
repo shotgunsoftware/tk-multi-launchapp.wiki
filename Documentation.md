@@ -16,6 +16,7 @@ Currently supported applications and engines are:
 * MotionBuilder
 * Nuke
 * Photoshop
+* Mari
 * Houdini
 * Softimage
 * Flame
