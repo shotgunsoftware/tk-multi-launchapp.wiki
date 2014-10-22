@@ -1,11 +1,15 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
-# v0.5.1
-Update the project python bootstrap to reset PATH
+# v0.5.2
+Minor adjustments to the Flame bootstrap sequence.
 
 *Details:*
 
-Make sure applications are launched with the proper DllDirectory set (such as maxplus).
+This changes the way the Flame family is being launched so that it gains greater control
+over the boostrap and launch process. The actual executable argument is being sent in
+to Flame so that this can be re-written by the engine at runtime, effectively allowing
+the Flame engine to run the DCC launch through its own wrapper script. This is to ensure
+that a particular environment is being set up where all library dependencies are working etc.
 
 
 # v0.5.0
