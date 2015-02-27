@@ -1,5 +1,13 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.2
+improved error when trying to run 3dsmax 2015 with the old tk-3dsmax engine
+
+*Details:*
+
+3dsmax 2015 requires the newer tk-3dsmaxplus engine to run. However, users may upgrade from older versions of 3dsmax and not realize this. Previously when doing so, they would get an unhelpful error message when the bootstrap script attempted to run on startup. This change catches the error at that point and displays a dialog explaining the need to use the newer tk-3dsmaxplus engine instead.
+
+
 # v0.6.1
 App now backups the environment variables before launching an app and restores them afterwards.
 
@@ -187,6 +195,8 @@ Fixed issues with launching 3dsmax, removed the platforms parameter from the con
 
 # v0.0.1
 Initial Release to the Tank Store.
+
+
 
 
 
