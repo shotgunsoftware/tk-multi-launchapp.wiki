@@ -1,5 +1,18 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.5
+add additional tokens to specify parts of the version string
+
+*Details:*
+
+Allows defining groups in the version string using `()`s. You can then reference them in order as tokens in the `icon`, `*_path`, and `menu_name` settings. For example, if the version setting is `["(9.0)v4(beta1)"]`, the resulting available tokens would be:
+```
+{version}: "9.0v4beta1"
+{v0}: "9.0"
+{v1}: "beta1"
+```
+
+
 # v0.6.4
 Updated signature for the generic engine boostrap call.
 
@@ -201,6 +214,8 @@ Fixed issues with launching 3dsmax, removed the platforms parameter from the con
 
 # v0.0.1
 Initial Release to the Tank Store.
+
+
 
 
 
