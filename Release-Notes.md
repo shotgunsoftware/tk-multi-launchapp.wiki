@@ -5,11 +5,6 @@ _2015-Aug-04_
 
 this is just a test
 
-# v0.6.7
-_2015-Aug-04_
-
-this is just a test
-
 # v0.6.6
 app_path, app_args, and version parameters passed to both hooks
 
