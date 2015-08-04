@@ -5,6 +5,11 @@ _2015-Aug-04_
 
 this is just a test
 
+# v0.6.7
+_2015-Aug-04_
+
+this is just a test
+
 # v0.6.6
 app_path, app_args, and version parameters passed to both hooks
 
@@ -227,6 +232,8 @@ Fixed issues with launching 3dsmax, removed the platforms parameter from the con
 
 # v0.0.1
 Initial Release to the Tank Store.
+
+
 
 
 
