@@ -47,7 +47,7 @@ launch_nuke:
 
 ## Set Environment Variables and Automate Behavior at Launch
 
-Applications often require certain certain environment variables, plugin paths, etc. to be set in order to properly function in a studio pipeline. The launch app helps cover this case via the 'before_app_launch' hook, which allows you to define a snippet of code to run each time an application starts up. By default, the 'before_app_launch' hook is a simple pass-through that does nothing, but it can be overridden by following the instructions in <a href='https://toolkit.shotgunsoftware.com/entries/24024798#Using%20Hooks%20to%20customize%20App%20Behaviour'>this doc</a>.
+Applications often require certain certain environment variables, plugin paths, etc. to be set in order to properly function in a studio pipeline. The launch app helps cover this case via the 'before_app_launch' hook, which allows you to define a snippet of code to run each time an application starts up. By default, the 'before_app_launch' hook is a simple pass-through that does nothing, but it can be overridden by following the instructions in <a href='https://support.shotgunsoftware.com/entries/95442818#Using%20Hooks%20to%20customize%20App%20Behaviour'>this doc</a>.
 
 For example, if you use <a href='https://www.zyncrender.com/'>Zync Render</a>, the Zync Maya plugin directory needs to be part of both $PYTHONPATH and $XBMLANGPATH. To have the launch app set these environment variables, update the 'before_app_launch' hook with a few lines of code, as follows:
 
@@ -98,11 +98,11 @@ As you can imagine, there are many possibilities here, and the launch app aims t
 
 ## Launching Applications that do not have an Engine Yet
 
-You can also use the launch app to start up applications that do not have a toolkit engine yet.
+You can also use the launch app to start up applications that do not have a Toolkit engine yet.
 In this case, folders will be created on disk for the shot, task or asset you are launching from
 and the application will be launched, but no code will run after application startup and no 
 Shotgun menu will appear inside the application. This means that you can launch applications
-that are not yet supported by toolkit from within Shotgun. 
+that are not yet supported by Toolkit from within Shotgun. 
 
 In order to do this, configure the app with paths to the application you wish to launch, but leave
 the engine option as an empty string.
