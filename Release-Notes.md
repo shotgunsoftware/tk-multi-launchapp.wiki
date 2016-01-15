@@ -1,5 +1,12 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.0
+Favors bootstrap routines provided by the engine over those contained in the app.
+
+*Details:*
+
+If the engine contains bootstrapping logic it will be used. If it does not then launchapp will fall back on its internal logic.
+
 # v0.6.7
 **2015-Nov-04**
 
