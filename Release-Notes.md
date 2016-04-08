@@ -1,5 +1,15 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.4
+**2016-Apr-08**
+
+adds support for version token replacement in args setting
+
+*Details:*
+
+This enables clients who use a wrapper to launch their DCC, take advantage of the version tokens in the `*_args` setting for launching multiple versions of their DCC.
+
+
 # v0.7.3
 **2016-Feb-29**
 
@@ -259,6 +269,8 @@ Fixed issues with launching 3dsmax, removed the platforms parameter from the con
 
 # v0.0.1
 Initial Release to the Tank Store.
+
+
 
 
 
