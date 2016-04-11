@@ -1,5 +1,15 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.5
+**2016-Apr-11**
+
+Removed  error when launching from a Task in the Shotgun web application without an associated Pipeline Step
+
+*Details:*
+
+It is completely valid to have a schema that uses Tasks that do not have an associated Pipeline Step. Previously, we would raise an exception when launching from a Task in the Shotgun web UI that had no associated Pipeline Step.
+
+
 # v0.7.4
 **2016-Apr-08**
 
@@ -269,6 +279,8 @@ Fixed issues with launching 3dsmax, removed the platforms parameter from the con
 
 # v0.0.1
 Initial Release to the Tank Store.
+
+
 
 
 
