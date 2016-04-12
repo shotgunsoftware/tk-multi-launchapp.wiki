@@ -17,19 +17,12 @@ adds support for version token replacement in args setting
 
 (_NOT RELEASED_) Removed error when launching from a Task in the Shotgun web application without an associated Pipeline Step
 
-*Details:*
-
-It is completely valid to have a schema that uses Tasks that do not have an associated Pipeline Step. Previously, we would raise an exception when launching from a Task in the Shotgun web UI that had no associated Pipeline Step.
-
 
 # v0.7.4
 **2016-Apr-08**
 
 (_NOT RELEASED_) adds support for version token replacement in args setting
 
-*Details:*
-
-This enables clients who use a wrapper to launch their DCC, take advantage of the version tokens in the `*_args` setting for launching multiple versions of their DCC.
 
 # v0.7.3
 **2016-Feb-29**
