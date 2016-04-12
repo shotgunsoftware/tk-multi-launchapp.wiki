@@ -7,7 +7,8 @@ adds support for version token replacement in args setting
 
 *Details:*
 
-* This enables clients who use a wrapper to launch their DCC, take advantage of the version tokens in the *_args setting for launching multiple versions of their DCC.
+* This enables clients who use a wrapper to launch their DCC, take advantage of the version tokens in the `*_args` setting for launching multiple versions of their DCC.
+
 * Removed error when launching from a Task in the Shotgun web application without an associated Pipeline Step. It is completely valid to have a schema that uses Tasks that do not have an associated Pipeline Step. Previously, we would raise an exception when launching from a Task in the Shotgun web UI that had no associated Pipeline Step.
 
 
