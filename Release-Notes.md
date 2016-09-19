@@ -3,7 +3,7 @@ Welcome to the release notes for the Multi Launch App. Below you will find an ov
 # v0.7.7
 **2016-Sep-19**
 
-Compatibility changes for 3ds Max 2017 support.
+PATH environment variable fixes for 3ds Max 2017 compatibility.
 
 # v0.7.6
 **2016-Apr-12**
