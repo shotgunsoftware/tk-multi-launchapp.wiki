@@ -1,5 +1,14 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.8.0
+**2016-Oct-06**
+
+Removes Maya 2012/2013 specific SSL patching.
+
+*Details:*
+
+Support for Maya versions older than 2014 has been deprecated.
+
 # v0.7.7
 **2016-Sep-19**
 
