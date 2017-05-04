@@ -1,5 +1,19 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.0
+**2017-May-04**
+
+Support for software entity based launching.
+
+*Details:*
+
+- When connected to shotgun 7.2 and above, adds support for the software entity. This is disabled by default and can be turned on via a use_software_entity setting.
+- Adds parameters needed for the upcoming websockets integration
+- Adds support for better grouping and group defaults. If used, these will propagate to the register command call and will be utilized by engines that implement command grouping.
+- Support for automatic software scanning interfaces. Used in conjunction with the software entity, allowing a setup where the launch app reaches out to an engine and requests that the engine reports which software installations are detected on the current machine.
+
+
+
 # v0.8.2
 **2017-Mar-15**
 
@@ -306,6 +320,8 @@ Fixed issues with launching 3dsmax, removed the platforms parameter from the con
 
 # v0.0.1
 Initial Release to the Tank Store.
+
+
 
 
 
