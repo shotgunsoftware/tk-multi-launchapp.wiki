@@ -1,5 +1,14 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.9
+**2017-Sep-19**
+
+Ensures that the requested engine instance is configured.
+
+*Details:*
+
+When the before_register_command hook changes the engine instance name to be used by a launcher, we now ensure that the new engine instance is configured in the current environment before going ahead with the command registration with the engine.
+
 # v0.9.8
 **2017-Sep-18**
 
