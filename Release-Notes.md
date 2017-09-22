@@ -1,5 +1,14 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.10
+**2017-Sep-22**
+
+Adds a skip_engine_instances app setting.
+
+*Details:*
+
+This can be used to allow an engine instance to be configured for a given environment without a launcher existing for it. This is useful in the case of Nuke Studio, where we want to allow for context changes into certain environments, but we only want the application to be launchable from a project environment.
+
 # v0.9.9
 **2017-Sep-19**
 
