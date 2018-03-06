@@ -1,5 +1,14 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.10.0
+**2018-Mar-06**
+
+On OS X, we now allow for both .app and unix-style executable launches.
+
+*Details:*
+
+Removes Flame-specific logic in favor of a generic solution. We now look at what kind of path we're being asked to launch on OS X: if it's a .app application bundle, we use the "open" command, and if it's not we treat it like any other Unix-style executable.
+
 # v0.9.15
 **2017-Dec-04**
 
