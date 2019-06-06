@@ -7,7 +7,7 @@ Fixes multiple launch args being combined as one on Mac.
 
 *Details:*
 
-Fixes an issue on Mac where if you provided multiple launch args, and you were pointing to the `.app` file for your software, then it would encapsulate all the args in one string, effectively providing them as a single arg in the command rather than as multiple.
+Fixes an issue on Mac where if you provided multiple launch args, and you were pointing to the `.app` file for your software, then it would encapsulate all the args in one string, effectively providing them as a single arg in the command rather than as multiple. Thanks goes to Stéphane Deverly for suggesting the fix.
 
 # v0.10.2
 **2018-Oct-29**
