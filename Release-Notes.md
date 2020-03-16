@@ -1,5 +1,16 @@
 Welcome to the release notes for the Multi Launch App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.2
+**2020-Mar-16**
+
+New features
+
+**Details:**
+
+- When using the `Software` entity launcher, the `Software` entity now gets passed through as a keyword argument to the `before_app_launch.py` and `app_launch.py` hooks. Additional `Software` entity fields can be specified via the new `software_entity_extra_fields` app setting. They will be fetched by the app and and included in the `Software` entity dictionary that gets passed to the hooks. We have **Unai Martínez Barredo** to thank for their awesome help on implementing this.
+- The contents of the `Software` entity `description` field will now be used as the Tooltip message in Shotgun Desktop if provided. A big thanks goes to **Joe Yu** for providing that.
+- You can now specify args on the `Software` entity via the dedicated args fields, and have them take effect without having to also set the path to the software. In short custom args can now be used in conjunction with the auto software detection logic.
+
 # v0.11.1
 **2020-Jan-28**
 
