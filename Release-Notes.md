@@ -3,7 +3,7 @@ Welcome to the release notes for the Multi Launch App. Below you will find an ov
 # v0.12.5
 **2023-Oct-27**
 
-* Supports Python 3.10 syntax
+* No new features are included in this release.
 
 # v0.12.4
 **2023-Sep-26**
